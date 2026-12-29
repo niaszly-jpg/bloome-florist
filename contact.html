@@ -1,0 +1,340 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us | Bloome Florist</title>
+
+    <link rel="stylesheet" href="./style.css">
+	<link rel="icon" type="image/png" href="sakura.png">
+</head>
+
+<body>
+
+   <!-- HEADER -->
+<header class="site-header">
+
+    <div class="header-content">
+        <h1>Bloome Florist</h1>
+        <p>Where Every Bloom Tells a Story</p>
+    </div>
+
+    <nav class="nav-menu" id="siteNav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="shop.html">Shop</a>
+        <a href="cart.html">Shopping Cart</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact Us</a>
+    </nav>
+<!-- LIVE DATE AND TIME -->
+<div class="date-time-display">
+    <span id="currentDate">Loading date...</span>
+    <span class="date-time-divider">|</span>
+    <span id="currentTime">Loading time...</span>
+</div>
+
+    <button class="menu-toggle" id="menuToggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
+</header>
+
+   
+<main>
+
+    <!-- CONTACT INTRODUCTION -->
+    <section class="contact-banner">
+        <h2>Contact Us</h2>
+
+        <p>
+            We would love to hear from you!
+            Contact Bloome Florist for enquiries,
+            orders and special flower arrangements.
+        </p>
+    </section>
+
+
+    <!-- CONTACT INFORMATION AND ENQUIRY -->
+    <section class="contact-section">
+
+        <div class="contact-heading">
+            <h2>Keep In Touch</h2>
+
+            <p>
+                Have a question or need assistance?
+                Our team is here to help. Keep in touch
+                with us or send us a message below.
+            </p>
+        </div>
+
+
+        <div class="contact-layout">
+
+            <!-- LEFT: CONTACT DETAILS -->
+            <div class="contact-details">
+
+                <h3>Contact Information</h3>
+
+                <p class="contact-details-intro">
+                    Feel free to contact us through
+                    any of the following details.
+                </p>
+
+               <div class="contact-info-item location-item">
+    <div class="contact-icon">📍</div>
+    <div class="location-text">
+        <h4>Our Location</h4>
+        <p>Bloome Florist</p>
+        <p>174–178, Jalan Padungan,</p>
+        <p>93100 Kuching, Sarawak, Malaysia.</p>
+    </div>
+</div>
+                <div class="contact-info-item">
+                    <div class="contact-icon">☎</div>
+                    <div>
+                        <h4>Phone Number</h4>
+                        <p>+60 82-555 1234</p>
+                    </div>
+                </div>
+
+                <div class="contact-info-item">
+                    <div class="contact-icon">✉</div>
+                    <div>
+                        <h4>Email Address</h4>
+                        <p>BFlorist@gmail.com</p>
+                    </div>
+                </div>
+
+                <div class="contact-info-item">
+                    <div class="contact-icon">◷</div>
+                    <div>
+                        <h4>Business Hours</h4>
+                        <p>Monday - Saturday</p>
+                        <p>9:30 AM - 6:30 PM</p>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- RIGHT: ENQUIRY FORM -->
+            <div class="contact-form-container">
+
+                <h3>Contact Form</h3>
+
+                <p>
+                    Complete the form below and let us
+                    know how we can assist you.
+                </p>
+
+                <form id="contact-form">
+
+                    <label for="customer-name">
+                        Your Name
+                    </label>
+
+                    <input type="text"
+                           id="customer-name"
+                           placeholder="Enter your name"
+                           required>
+
+
+                    <label for="customer-email">
+                        Email Address
+                    </label>
+
+                    <input type="email"
+                           id="customer-email"
+                           placeholder="Enter your email"
+                           required>
+
+
+                    <label for="customer-subject">
+                        Subject
+                    </label>
+
+                    <input type="text"
+                           id="customer-subject"
+                           placeholder="Enter your subject"
+                           required>
+
+
+                    <label for="customer-message">
+                        Your Message
+                    </label>
+
+                    <textarea id="customer-message"
+                              placeholder="Write your message here..."
+                              rows="5"
+                              required></textarea>
+
+
+                    <button type="submit">
+                        Send Message
+                    </button>
+
+                    <p id="form-message"></p>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SOCIAL MEDIA -->
+<section class="social-section">
+
+    <h2 class="instagram-heading">
+        <img src="instagram.png" alt="Instagram Icon">
+        Follow Our Instagram
+    </h2>
+
+    <p>
+        Stay connected with Bloome Florist!
+        Follow us for beautiful bouquets, floral inspiration
+        and our latest collections.
+    </p>
+
+    <div class="social-links">
+
+        <a href="https://www.instagram.com/bloomeflorist.co/"
+           target="_blank"
+           rel="noopener noreferrer">
+            @bloomeflorist.co
+        </a>
+
+    </div>
+
+</section>
+
+
+    <!-- DELIVERY INFORMATION -->
+    <section class="delivery-section">
+
+        <h2>Delivery Information</h2>
+
+        <p class="delivery-intro">
+            We want every bouquet to reach you beautifully
+            and safely. Here is some information about our
+            delivery and collection arrangements.
+        </p>
+
+        <div class="delivery-container">
+
+            <div class="delivery-card">
+                <h3>Delivery Areas</h3>
+                <p>
+                    Delivery enquiries are welcome from
+                    customers in Kuching and nearby areas.
+                    Please contact us to confirm availability.
+                </p>
+            </div>
+
+            <div class="delivery-card">
+                <h3>Delivery Arrangements</h3>
+                <p>
+                    Contact us to discuss your preferred
+                    delivery date and arrangements for
+                    your flower order.
+                </p>
+            </div>
+
+            <div class="delivery-card">
+                <h3>Flower Collection</h3>
+                <p>
+                    Prefer to collect your bouquet?
+                    Contact us in advance to discuss
+                    the collection arrangements.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FAQ SECTION -->
+    <section class="faq-section">
+
+        <h2>Frequently Asked Questions (FAQ)</h2>
+
+        <p class="faq-intro">
+            Have questions about our flowers or services?
+            Find some helpful answers below.
+        </p>
+
+        <div class="faq-container">
+
+            <details class="faq-item">
+                <summary>How can I place an order?</summary>
+                <p>
+                    You can browse our flower collections on the
+                    Our Flowers page and add your preferred bouquet
+                    to the shopping cart.
+                </p>
+            </details>
+
+            <details class="faq-item">
+                <summary>Can I request a special flower arrangement?</summary>
+                <p>
+                    Yes! You can contact us to discuss your preferred
+                    flowers, colours and arrangement ideas.
+                </p>
+            </details>
+
+            <details class="faq-item">
+                <summary>Do you provide flower delivery?</summary>
+                <p>
+                    We welcome delivery enquiries in Kuching and
+                    nearby areas. Please contact us to confirm
+                    delivery availability.
+                </p>
+            </details>
+
+            <details class="faq-item">
+                <summary>Can I collect my flowers?</summary>
+                <p>
+                    Yes. Please contact us in advance to discuss
+                    the available collection arrangements.
+                </p>
+            </details>
+
+            <details class="faq-item">
+                <summary>How can I contact Bloome Florist?</summary>
+                <p>
+                    You can reach us through our contact information
+                    or send us an enquiry using the contact form above.
+                </p>
+            </details>
+
+        </div>
+
+    </section>
+
+</main>
+
+</section>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <p>Bloome Florist</p>
+        <p>Where Every Bloom Tells a Story</p>
+        <p>&copy; 2026 Bloome Florist. All Rights Reserved.</p>
+		<p>The website is developed to fulfill the requirements of IMD318</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

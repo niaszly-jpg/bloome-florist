@@ -1,0 +1,136 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Bloome Florist | Home</title>
+
+    <link rel="stylesheet" href="style.css">
+	<link rel="icon" type="image/png" href="sakura.png">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="site-header">
+
+        <!-- WEBSITE NAME -->
+        <div class="header-content">
+            <h1>Bloome Florist</h1>
+            <p>Where Every Bloom Tells a Story</p>
+        </div>
+
+        <!-- NAVIGATION LINKS -->
+        <nav class="nav-menu" id="siteNav">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="shop.html">Shop</a>
+            <a href="cart.html">Shopping Cart</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact Us</a>
+        </nav>
+		
+		<!-- LIVE DATE AND TIME -->
+<div class="date-time-display">
+    <span id="currentDate">Loading date...</span>
+    <span class="date-time-divider">|</span>
+    <span id="currentTime">Loading time...</span>
+</div>
+
+        <!-- HAMBURGER MENU -->
+        <button class="menu-toggle" id="menuToggle"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <main>
+
+        <section class="hero">
+            <h2>Flowers That Speak From the Heart</h2>
+
+            <p>
+                Beautiful flowers for beautiful moments.
+                Make someone's day special with our lovely
+                floral arrangements.
+            </p>
+
+            <a href="gallery.html">Browse Our Collections</a>
+        </section>
+
+
+       
+<!-- FEATURED FLOWERS -->
+<section class="featured">
+    <h2>Our Featured Bouquets</h2>
+
+    <p>Discover our lovely flower collections.</p>
+
+    <div class="flower-container">
+
+        <div class="flower-card">
+            <img src="rose1big.png" alt="Classic Red Roses">
+            <h3>Classic Red Roses</h3>
+            <a href="shop.html">Shopping Now</a>
+        </div>
+
+        <div class="flower-card">
+            <img src="tulip 1.jpeg" alt="Beautiful Pink Tulips">
+            <h3>Beautiful Pink Tulips</h3>
+            <a href="shop.html">Shopping Now</a>
+        </div>
+
+        <div class="flower-card">
+            <img src="sunflower4.png" alt="Sunny Sunflowers">
+            <h3>Sunny Sunflowers</h3>
+            <a href="shop.html">Shopping Now</a>
+        </div>
+
+    </div>
+</section>
+
+
+
+       
+<!-- PROMOTION -->
+<section class="promotion">
+
+    <h2>Make Every Moment Special</h2>
+
+    <p>
+        From birthdays to anniversaries, let our flowers
+        express your love and appreciation.
+    </p>
+
+    <!-- BACKGROUND MUSIC -->
+<audio id="backgroundMusic" loop>
+    <source src="Harry Styles - Coming Up Roses (Lyrics).mp3" type="audio/mpeg">
+</audio>
+
+<button type="button" id="musicToggle">
+    ♫ Turn On Music
+</button>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <p>Bloome Florist</p>
+        <p>Where Every Bloom Tells a Story</p>
+        <p>&copy; 2026 Bloome Florist. All Rights Reserved.</p>
+		<p>The website is developed to fulfill the requirements of IMD318</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

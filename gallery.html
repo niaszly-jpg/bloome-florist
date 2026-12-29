@@ -1,0 +1,307 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Gallery | Bloome Florist</title>
+
+    <link rel="stylesheet" href="style.css">
+	<link rel="icon" type="image/png" href="sakura.png">
+</head>
+
+<body>
+
+   <!-- HEADER -->
+<header class="site-header">
+
+    <div class="header-content">
+        <h1>Bloome Florist</h1>
+        <p>Where Every Bloom Tells a Story</p>
+    </div>
+
+    <nav class="nav-menu" id="siteNav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="shop.html">Shop</a>
+        <a href="cart.html">Shopping Cart</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact Us</a>
+    </nav>
+
+<!-- LIVE DATE AND TIME -->
+<div class="date-time-display">
+    <span id="currentDate">Loading date...</span>
+    <span class="date-time-divider">|</span>
+    <span id="currentTime">Loading time...</span>
+</div>
+
+    <button class="menu-toggle" id="menuToggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
+</header>
+
+    <main>
+
+        <!-- GALLERY INTRODUCTION -->
+<section class="product-banner gallery-banner">
+
+    <h2>Our Flower Gallery</h2>
+
+    <p>
+        Explore our beautiful collection of floral arrangements,
+        colourful bouquets and special creations.
+        Every bloom tells a story worth remembering.
+    </p>
+
+</section>
+
+        
+<!-- GALLERY COLLECTION -->
+<section class="flower-section gallery-section">
+
+    <h2>Beautiful Moments in Bloom</h2>
+
+    <div class="gallery-container">
+
+        <!-- 1. ROMANTIC ROSES -->
+        <div class="gallery-card">
+            <div class="gallery-placeholder">
+                <img src="redroses.jpg" alt="Romantic rose bouquet">
+            </div>
+            <h3>Romantic Roses</h3>
+            <p>Elegant rose bouquets for love and anniversaries.</p>
+        </div>
+
+        <!-- 2. WEDDING BOUQUETS -->
+        <div class="gallery-card">
+            <div class="gallery-placeholder">
+                <img src="wedding.jpg" alt="Wedding flower arrangements">
+            </div>
+            <h3>Wedding Bouquets</h3>
+            <p>Beautiful bouquets and floral decorations for unforgettable weddings.</p>
+        </div>
+
+        <!-- 3. BIRTHDAY FLOWERS -->
+        <div class="gallery-card">
+            <div class="gallery-placeholder">
+                <img src="birthday.jpg" alt="Birthday flower arrangement">
+            </div>
+            <h3>Birthday Flowers</h3>
+            <p>Colourful flower gifts to celebrate special birthdays.</p>
+        </div>
+
+        <!-- 4. SWEET TULIPS -->
+        <div class="gallery-card">
+            <div class="gallery-placeholder">
+                <img src="tulips.jpg" alt="Tulip bouquet">
+            </div>
+            <h3>Sweet Tulips</h3>
+            <p>Lovely tulip arrangements for meaningful moments.</p>
+        </div>
+
+        <!-- 5. PASTEL COLLECTION -->
+        <div class="gallery-card">
+            <div class="gallery-placeholder">
+                <img src="pastel.jpg" alt="Pastel flower arrangement">
+            </div>
+            <h3>Pastel Collection</h3>
+            <p>Soft-coloured bouquets with elegant wrapping.</p>
+        </div>
+
+        <!-- 6. ELEGANT WHITE BLOOMS -->
+        <div class="gallery-card">
+            <div class="gallery-placeholder">
+                <img src="white.jpg" alt="Elegant white flowers">
+            </div>
+            <h3>Elegant White Blooms</h3>
+            <p>Simple and timeless floral designs.</p>
+        </div>
+
+        <!-- 7. TROPICAL BLOOMS -->
+        <div class="gallery-card">
+            <div class="gallery-placeholder">
+                <img src="tropical.jpg" alt="Tropical flower arrangement">
+            </div>
+            <h3>Tropical Blooms</h3>
+            <p>Bright and vibrant flowers inspired by nature.</p>
+        </div>
+
+        <!-- 8. GARDEN COLLECTION -->
+        <div class="gallery-card">
+            <div class="gallery-placeholder">
+                <img src="garden.jpg" alt="Garden-inspired flower arrangement">
+            </div>
+            <h3>Garden Collection</h3>
+            <p>Fresh and charming flowers for every occasion.</p>
+        </div>
+
+        <!-- 9. LAVENDER DREAMS -->
+        <div class="gallery-card">
+            <div class="gallery-placeholder">
+                <img src="lavender.jpg" alt="Lavender floral arrangement">
+            </div>
+            <h3>Lavender Dreams</h3>
+            <p>Soft floral arrangements with a graceful touch.</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- IMAGE ZOOM VIEWER -->
+<div class="image-viewer" id="imageViewer">
+
+    <button class="close-viewer" id="closeViewer">&times;</button>
+
+    <button class="zoom-btn" id="zoomOut">−</button>
+    <button class="zoom-btn" id="zoomIn">+</button>
+
+    <img src="" alt="Enlarged flower picture" id="viewerImage">
+
+</div>
+
+<!-- FLOWER VIDEO GALLERY -->
+<section class="video-gallery">
+
+    <h2>Bloom & Learn</h2>
+    <p>Discover more about flowers and how to care for them.</p>
+
+    <div class="video-container">
+
+        <div class="video-card">
+            <video controls>
+                <source src="vid2.mp4" type="video/mp4">
+                Your browser does not support this video.
+            </video>
+
+            <h3>About Flowers</h3>
+        </div>
+
+        <div class="video-card">
+            <video controls>
+                <source src="vid1.mp4" type="video/mp4">
+                Your browser does not support this video.
+            </video>
+
+            <h3>How to Take Care of Flowers</h3>
+        </div>
+
+    </div>
+
+</section>
+
+        <!-- CUSTOMER FEEDBACK -->
+        <section class="customer-feedback">
+
+            <h2>What Our Customers Say</h2>
+
+            <p class="feedback-intro">
+                Every beautiful bloom comes with a special story.
+                Here are some kind words from our customers.
+            </p>
+
+            <div class="feedback-container">
+
+                <div class="feedback-card">
+                    <div class="feedback-stars">★★★★★</div>               
+                    <p>
+                        "The bouquet was beautifully arranged.
+                        I really love the colours and presentation!"
+                    </p>
+                    <h4>— Yasmin</h4>
+                </div>
+
+                <div class="feedback-card">
+                    <div class="feedback-stars">★★★★★</div>
+                    <p>
+                        "The flowers were lovely and the packaging
+                        was beautiful. Perfect for my special occasion!"
+                    </p>
+                    <h4>— Khaidir</h4>
+                </div>
+
+                <div class="feedback-card">
+                    <div class="feedback-stars">★★★★★</div>
+                    <p>
+                        "Such a wonderful flower collection.
+                        I would definitely recommend Bloome Florist!"
+                    </p>
+                    <h4>— Alia</h4>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SHARE YOUR EXPERIENCE -->
+        <section class="feedback-form-section">
+
+            <h2>Share Your Experience</h2>
+
+            <p>
+                We would love to hear about your experience
+                with Bloome Florist!
+            </p>
+
+            <form id="customer-feedback-form">
+
+                <div class="feedback-input">
+                    <label for="customer-name">Your Name</label>
+                    <input
+                        type="text"
+                        id="customer-name"
+                        placeholder="Enter your name"
+                        required>
+                </div>
+
+                <div class="feedback-input">
+                    <label for="customer-rating">Your Rating</label>
+                    <select id="customer-rating" required>
+                        <option value="">Select your rating</option>
+                        <option value="5">★★★★★ - Excellent</option>
+                        <option value="4">★★★★ - Very Good</option>
+                        <option value="3">★★★ - Good</option>
+                        <option value="2">★★ - Fair</option>
+                        <option value="1">★ - Poor</option>
+                    </select>
+                </div>
+
+                <div class="feedback-input">
+                    <label for="customer-comment">Your Feedback</label>
+                    <textarea
+                        id="customer-comment"
+                        rows="5"
+                        placeholder="Share your experience with us..."
+                        required></textarea>
+                </div>
+
+                <button type="submit">Submit Feedback</button>
+
+                <p id="feedback-message"></p>
+
+            </form>
+
+        </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <p>Bloome Florist</p>
+        <p>Where Every Bloom Tells a Story</p>
+        <p>&copy; 2026 Bloome Florist. All Rights Reserved.</p>
+		<p>The website is developed to fulfill the requirements of IMD318</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

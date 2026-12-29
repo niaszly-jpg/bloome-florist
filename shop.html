@@ -1,0 +1,318 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Shop | Bloome Florist</title>
+
+    <link rel="stylesheet" href="style.css">
+	<link rel="icon" type="image/png" href="sakura.png">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="site-header">
+
+        <div class="header-content">
+            <h1>Bloome Florist</h1>
+            <p>Where Every Bloom Tells a Story</p>
+        </div>
+
+        <nav class="nav-menu" id="siteNav">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="shop.html">Shop</a>
+            <a href="cart.html">Shopping Cart</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact Us</a>
+        </nav>
+		
+		<!-- LIVE DATE AND TIME -->
+<div class="date-time-display">
+    <span id="currentDate">Loading date...</span>
+    <span class="date-time-divider">|</span>
+    <span id="currentTime">Loading time...</span>
+</div>
+
+        <button class="menu-toggle" id="menuToggle"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+    </header>
+
+    <main>
+
+        <!-- SHOP INTRODUCTION -->
+        <section class="shop-banner">
+            <h2>Our Flower Collection</h2>
+
+            <p>
+                Find the perfect flowers for every special moment.
+                Explore our beautiful collection and share happiness
+                with someone you love.
+            </p>
+        </section>
+
+        <!-- FLOWER COLLECTION -->
+<section class="shop-section">
+
+    <h2>Explore Our Flowers</h2>
+
+    <div class="shop-container">
+
+        <!-- CLASSIC RED ROSES -->
+
+        <div class="shop-card">
+            <div class="option-image">
+                <img src="rose1big.png" alt="Classic Rose Bouquet">
+            </div>
+            <h3>BF-RR001 RedRose Bouquet</h3>
+            <label>Quantity:</label>
+            <input type="number" class="flower-quantity" value="1" min="1">
+            <p class="selected-price">Total Price: RM 180.00</p>
+            <button type="button" class="add-to-cart">Add to Cart</button>
+            <p class="cart-message"></p>
+        </div>
+
+        <div class="shop-card">
+            <div class="option-image">
+                <img src="elegant.jpg" alt="Elegant Rose Bouquet">
+            </div>
+            <h3>BF-RR002 RedRose Bouquet</h3>
+            <label>Quantity:</label>
+            <input type="number" class="flower-quantity" value="1" min="1">
+            <p class="selected-price">Total Price: RM 300.00</p>
+            <button type="button" class="add-to-cart">Add to Cart</button>
+            <p class="cart-message"></p>
+        </div>
+
+        <div class="shop-card">
+            <div class="option-image">
+                <img src="romantic.jpeg" alt="Romantic Rose Bouquet">
+            </div>
+            <h3>BF-RR003 RedRose Bouquet</h3>
+            <label>Quantity:</label>
+            <input type="number" class="flower-quantity" value="1" min="1">
+            <p class="selected-price">Total Price: RM 250.00</p>
+            <button type="button" class="add-to-cart">Add to Cart</button>
+            <p class="cart-message"></p>
+        </div>
+
+
+        <!-- PINK TULIPS -->
+
+        <div class="shop-card">
+            <div class="option-image">
+                <img src="tulip 1.jpeg" alt="Sweet Pink">
+            </div>
+            <h3>BF-TP001 Tulips Bouquet</h3>
+            <label>Quantity:</label>
+            <input type="number" class="flower-quantity" value="1" min="1">
+            <p class="selected-price">Total Price: RM 100.00</p>
+            <button type="button" class="add-to-cart">Add to Cart</button>
+            <p class="cart-message"></p>
+        </div>
+
+        <div class="shop-card">
+            <div class="option-image">
+                <img src="blushing.png" alt="Blushing Beauty">
+            </div>
+            <h3>BF-TP002 Tulips Bouquet</h3>
+            <label>Quantity:</label>
+            <input type="number" class="flower-quantity" value="1" min="1">
+            <p class="selected-price">Total Price: RM 180.00</p>
+            <button type="button" class="add-to-cart">Add to Cart</button>
+            <p class="cart-message"></p>
+        </div>
+
+        <div class="shop-card">
+            <div class="option-image">
+                <img src="tulip 2.jpg" alt="Pink Elegance">
+            </div>
+            <h3>BF-TP003 Tulips Bouquet</h3>
+            <label>Quantity:</label>
+            <input type="number" class="flower-quantity" value="1" min="1">
+            <p class="selected-price">Total Price: RM 79.00</p>
+            <button type="button" class="add-to-cart">Add to Cart</button>
+            <p class="cart-message"></p>
+        </div>
+
+
+        <!-- SUNNY SUNFLOWERS -->
+
+        <div class="shop-card">
+            <div class="option-image">
+                <img src="sunflower4.png" alt="Sunny Delight">
+            </div>
+            <h3>BF-SF001 Sunflower Bouquet</h3>
+            <label>Quantity:</label>
+            <input type="number" class="flower-quantity" value="1" min="1">
+            <p class="selected-price">Total Price: RM 145.00</p>
+            <button type="button" class="add-to-cart">Add to Cart</button>
+            <p class="cart-message"></p>
+        </div>
+
+        <div class="shop-card">
+            <div class="option-image">
+                <img src="sunflower 3.png" alt="Golden Smile">
+            </div>
+            <h3>BF-SF002 Sunflower Bouquet</h3>
+            <label>Quantity:</label>
+            <input type="number" class="flower-quantity" value="1" min="1">
+            <p class="selected-price">Total Price: RM 230.00</p>
+            <button type="button" class="add-to-cart">Add to Cart</button>
+            <p class="cart-message"></p>
+        </div>
+
+        <div class="shop-card">
+            <div class="option-image">
+                <img src="sunflower 2.jpg" alt="Sunshine Love">
+            </div>
+            <h3>BF-SF003 Sunflower Bouquet</h3>
+            <label>Quantity:</label>
+            <input type="number" class="flower-quantity" value="1" min="1">
+            <p class="selected-price">Total Price: RM 70.00</p>
+            <button type="button" class="add-to-cart">Add to Cart</button>
+            <p class="cart-message"></p>
+        </div>
+
+
+        <!-- WHITE LILIES -->
+
+        <div class="shop-card">
+            <div class="option-image">
+                <img src="lilies1.jpeg" alt="Pure Elegance">
+            </div>
+            <h3>BF-LL001 Lilies Flower</h3>
+            <label>Quantity:</label>
+            <input type="number" class="flower-quantity" value="1" min="1">
+            <p class="selected-price">Total Price: RM 180.00</p>
+            <button type="button" class="add-to-cart">Add to Cart</button>
+            <p class="cart-message"></p>
+        </div>
+
+        <div class="shop-card">
+            <div class="option-image">
+                <img src="lilies2.jpeg" alt="Elegant White">
+            </div>
+            <h3>BF-LL002 Lilies Flower</h3>
+            <label>Quantity:</label>
+            <input type="number" class="flower-quantity" value="1" min="1">
+            <p class="selected-price">Total Price: RM 300.00</p>
+            <button type="button" class="add-to-cart">Add to Cart</button>
+            <p class="cart-message"></p>
+        </div>
+
+        <div class="shop-card">
+            <div class="option-image">
+                <img src="lilies3.jpeg" alt="Luxury Lily">
+            </div>
+            <h3>BF-LL003 Lilies Flower</h3>
+            <label>Quantity:</label>
+            <input type="number" class="flower-quantity" value="1" min="1">
+            <p class="selected-price">Total Price: RM 350.00</p>
+            <button type="button" class="add-to-cart">Add to Cart</button>
+            <p class="cart-message"></p>
+        </div>
+
+
+        <!-- PINK PEONIES -->
+
+        <div class="shop-card">
+            <div class="option-image">
+                <img src="pp1.jpeg" alt="Blush Romance">
+            </div>
+            <h3>BF-PN001 Peony Bouquet</h3>
+            <label>Quantity:</label>
+            <input type="number" class="flower-quantity" value="1" min="1">
+            <p class="selected-price">Total Price: RM 250.00</p>
+            <button type="button" class="add-to-cart">Add to Cart</button>
+            <p class="cart-message"></p>
+        </div>
+
+        <div class="shop-card">
+            <div class="option-image">
+                <img src="pp2.jpg" alt="Peony Dreams">
+            </div>
+            <h3>BF-PN002 Peony Bouquet</h3>
+            <label>Quantity:</label>
+            <input type="number" class="flower-quantity" value="1" min="1">
+            <p class="selected-price">Total Price: RM 350.00</p>
+            <button type="button" class="add-to-cart">Add to Cart</button>
+            <p class="cart-message"></p>
+        </div>
+
+        <div class="shop-card">
+            <div class="option-image">
+                <img src="pp3.jpeg" alt="Royal Bloom">
+            </div>
+            <h3>BF-PN003 Peony Bouquet</h3>
+            <label>Quantity:</label>
+            <input type="number" class="flower-quantity" value="1" min="1">
+            <p class="selected-price">Total Price: RM 150.00</p>
+            <button type="button" class="add-to-cart">Add to Cart</button>
+            <p class="cart-message"></p>
+        </div>
+
+
+        <!-- BABY'S BREATH -->
+
+        <div class="shop-card">
+            <div class="option-image">
+                <img src="baby1.jpeg" alt="Cloud Nine">
+            </div>
+            <h3>BF-BB001 BabyBreath Bouquet</h3>
+            <label>Quantity:</label>
+            <input type="number" class="flower-quantity" value="1" min="1">
+            <p class="selected-price">Total Price: RM 175.00</p>
+            <button type="button" class="add-to-cart">Add to Cart</button>
+            <p class="cart-message"></p>
+        </div>
+
+        <div class="shop-card">
+            <div class="option-image">
+                <img src="baby2.jpeg" alt="Pure Charm">
+            </div>
+            <h3>BF-BB002 BabyBreath Bouquet</h3>
+            <label>Quantity:</label>
+            <input type="number" class="flower-quantity" value="1" min="1">
+            <p class="selected-price">Total Price: RM 75.00</p>
+            <button type="button" class="add-to-cart">Add to Cart</button>
+            <p class="cart-message"></p>
+        </div>
+
+        <div class="shop-card">
+            <div class="option-image">
+                <img src="baby3.jpeg" alt="Dreamy White">
+            </div>
+            <h3>BF-BB003 BabyBreath Bouquet</h3>
+            <label>Quantity:</label>
+            <input type="number" class="flower-quantity" value="1" min="1">
+            <p class="selected-price">Total Price: RM 120.00</p>
+            <button type="button" class="add-to-cart">Add to Cart</button>
+            <p class="cart-message"></p>
+        </div>
+
+    </div>
+
+</section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>Bloome Florist</p>
+        <p>Where Every Bloom Tells a Story</p>
+        <p>&copy; 2026 Bloome Florist. All Rights Reserved.</p>
+		<p>The website is developed to fulfill the requirements of IMD318</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
